@@ -1,0 +1,215 @@
+@import "tailwindcss";
+
+:root {
+  --paper-bg: #f7f5ee;
+  --paper-surface: #fdfbf6;
+  --paper-header: #efeade;
+  --paper-kraft: #e9dfd0;
+  --paper-kraft-border: #c5b699;
+  --ink: #2a2926;
+  --ink-muted: #625e55;
+  --rule: #d5d0c5;
+  --rule-strong: #3a3832;
+  --accent: #4b6b4f;
+  --accent-dark: #38523b;
+  --accent-soft: #e8f0e8;
+  --accent-text: #fbfaf5;
+  --warn-text: #744e12;
+  --warn-bg: #f7f0de;
+  --warn-border: #c8a158;
+  --danger-text: #8c2e20;
+  --danger-bg: #f8e9e6;
+  --danger-border: #c97d70;
+  --danger-solid: #b84a39;
+  --tag-bg: #e5dac3;
+  --grid-minor: #ebe6d9;
+  --grid-major: #dfd9c9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--paper-bg);
+  background-image:
+    linear-gradient(to right, var(--grid-major) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-major) 1px, transparent 1px),
+    linear-gradient(to right, var(--grid-minor) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-minor) 1px, transparent 1px);
+  background-size:
+    100px 100px,
+    100px 100px,
+    20px 20px,
+    20px 20px;
+  color: var(--ink);
+  font-family:
+    "Hiragino Kaku Gothic ProN",
+    "Yu Gothic",
+    "Noto Sans JP",
+    sans-serif;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+.paper-sheet {
+  background: var(--paper-surface);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+}
+
+.clipboard-shell {
+  background: var(--paper-kraft);
+  border: 1px solid var(--paper-kraft-border);
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.clipboard-inner {
+  background: var(--paper-surface);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+}
+
+.paper-tape {
+  background: #efe6d3;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+}
+
+.paper-rule-top {
+  border-top: 2px solid var(--rule-strong);
+}
+
+.paper-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.paper-table th,
+.paper-table td {
+  border: 1px solid var(--rule);
+  padding: 0.45rem 0.55rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.paper-table th {
+  background: var(--paper-header);
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.paper-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  background: var(--paper-surface);
+  color: var(--ink);
+  padding: 0.35rem 0.65rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.paper-btn:hover:not(:disabled) {
+  background: var(--paper-header);
+}
+
+.paper-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.paper-btn-primary {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent-dark);
+}
+
+.paper-btn-primary:hover:not(:disabled) {
+  background: var(--accent-dark);
+}
+
+.paper-btn-subtle {
+  border-color: var(--rule);
+  background: var(--paper-bg);
+}
+
+.paper-btn-subtle:hover:not(:disabled) {
+  background: var(--paper-header);
+  border-color: var(--rule-strong);
+}
+
+.paper-input,
+.paper-select {
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  background: #fffefa;
+  color: var(--ink);
+  padding: 0.32rem 0.45rem;
+  font-size: 0.8125rem;
+  min-height: 2rem;
+}
+
+.paper-input:focus,
+.paper-select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.paper-notice-ok {
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  color: #2e4a32;
+}
+
+.paper-notice-warn {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  color: var(--warn-text);
+}
+
+.paper-notice-danger {
+  background: var(--danger-bg);
+  border: 1px solid var(--danger-border);
+  color: var(--danger-text);
+}
+
+.paper-stamp {
+  border: 1px solid var(--rule-strong);
+  background: var(--tag-bg);
+  color: var(--ink);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* クラフト調の控えめなスクロールバー */
+.craft-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+.craft-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.craft-scroll::-webkit-scrollbar-thumb {
+  background: #c8c0af;
+  border-radius: 4px;
+}
+.craft-scroll::-webkit-scrollbar-thumb:hover {
+  background: #a59b87;
+}

@@ -1,0 +1,626 @@
+[
+  {
+    "name": "タフスクリーン2ルーム TX/MDX",
+    "maker": "コールマン",
+    "category": "テント",
+    "storage_size_cm": {
+      "width": 35,
+      "depth": null,
+      "height": 74
+    },
+    "weight_kg": 20.5,
+    "price_yen": 103290,
+    "is_estimate": false,
+    "source_url": "https://ec.coleman.co.jp/item/2191009.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 約φ35×74cm（直径×長さ）のため奥行はnull。価格は希望小売価格（税込）、公式SALE価格66,000円あり"
+  },
+  {
+    "name": "アメニティドームM (SDE-001RH)",
+    "maker": "スノーピーク",
+    "category": "テント",
+    "storage_size_cm": {
+      "width": 74,
+      "depth": 22,
+      "height": 25
+    },
+    "weight_kg": 8,
+    "price_yen": 52800,
+    "is_estimate": false,
+    "source_url": "https://ec.snowpeak.co.jp/item/SNP0118A0266",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 74×22×25(h)cm。価格は公式定価52,800円（税込）、確認時SALE20,790円・在庫なし表示"
+  },
+  {
+    "name": "カマボコテント3M (T5-689-TN)",
+    "maker": "DOD",
+    "category": "テント",
+    "storage_size_cm": {
+      "width": 69,
+      "depth": 35,
+      "height": 31
+    },
+    "weight_kg": 19.5,
+    "price_yen": 79640,
+    "is_estimate": false,
+    "source_url": "https://www.dod.camp/product/t5_689_tn/",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 （約）W69×D35×H31cm、総重量（約）19.5kg。DOD STORE価格"
+  },
+  {
+    "name": "カマボコテント3S",
+    "maker": "DOD",
+    "category": "テント",
+    "storage_size_cm": {
+      "width": 68,
+      "depth": 28,
+      "height": 28
+    },
+    "weight_kg": 14.4,
+    "price_yen": 62700,
+    "is_estimate": false,
+    "source_url": "https://www.dod.camp/product/t5_689_tn/",
+    "checked_date": "2026-12-21",
+    "notes": "DOD公式カマボコテント3Mページ内比較表の数値 W68×D28×H28cm、総重量（約）14.4kg、DOD STORE価格"
+  },
+  {
+    "name": "Tradcanvas DX・PANEL オーニングプラトーテントXL (71201003)",
+    "maker": "ロゴス",
+    "category": "テント",
+    "storage_size_cm": {
+      "width": 70,
+      "depth": 31,
+      "height": 31
+    },
+    "weight_kg": 14.6,
+    "price_yen": 89000,
+    "is_estimate": false,
+    "source_url": "https://www.logos.ne.jp/freepaper/pdf/57",
+    "checked_date": "2026-12-21",
+    "notes": "ロゴス公式フリーペーパー掲載: 収納サイズ（約）70×31×31cm、総重量（約）14.6kg、価格89,000円（2022年掲載・税込）"
+  },
+  {
+    "name": "ワンタッチテント 3人用 (QC-OT210)",
+    "maker": "クイックキャンプ",
+    "category": "テント",
+    "storage_size_cm": {
+      "width": 17,
+      "depth": null,
+      "height": 102
+    },
+    "weight_kg": 2.8,
+    "price_yen": 9800,
+    "is_estimate": true,
+    "source_url": "https://campgoods.jp/onetouch-tent-recommend/",
+    "checked_date": "2026-12-21",
+    "notes": "二次出典。収納サイズ長さ102cm×幅17cm（2辺表記のため奥行null）、重量2.8kg、参考価格約9,800円"
+  },
+  {
+    "name": "XPヘキサタープ/MDX",
+    "maker": "コールマン",
+    "category": "タープ",
+    "storage_size_cm": {
+      "width": 18,
+      "depth": null,
+      "height": 74
+    },
+    "weight_kg": 7.6,
+    "price_yen": 23980,
+    "is_estimate": false,
+    "source_url": "https://ec.coleman.co.jp/item/2000028621.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 約φ18×74cm（直径×長さ）のため奥行はnull。価格は公式表示23,980円（税込）、確認時SALE10,890円"
+  },
+  {
+    "name": "いつかのタープ (TT5-631-TN)",
+    "maker": "DOD",
+    "category": "タープ",
+    "storage_size_cm": {
+      "width": 67,
+      "depth": 14,
+      "height": 14
+    },
+    "weight_kg": 5.4,
+    "price_yen": 11330,
+    "is_estimate": false,
+    "source_url": "https://www.dod.camp/product/tt5_631_tn/",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 （約）W67×D14×H14cm、総重量（約）5.4kg。参考価格（税込）"
+  },
+  {
+    "name": "アメニティタープ ヘキサLセット (TP-851SR)",
+    "maker": "スノーピーク",
+    "category": "タープ",
+    "storage_size_cm": {
+      "width": 80,
+      "depth": 17,
+      "height": 19
+    },
+    "weight_kg": 7.9,
+    "price_yen": 24486,
+    "is_estimate": true,
+    "source_url": "https://fashionwalker.com/commodity/SMGP2038D/SN1921DW001433/",
+    "checked_date": "2026-12-21",
+    "notes": "二次出典（販売店）。キャリーバッグサイズ80×17×19(h)cm、重量7.9kg、価格は販売店表示"
+  },
+  {
+    "name": "Black UV ヘキサタープセット L-BB (71808022)",
+    "maker": "ロゴス",
+    "category": "タープ",
+    "storage_size_cm": {
+      "width": 69,
+      "depth": 16,
+      "height": 16
+    },
+    "weight_kg": 4.4,
+    "price_yen": 19800,
+    "is_estimate": false,
+    "source_url": "https://www.logos.ne.jp/products/info/3178",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 収納サイズ（約）縦16×横69×高さ16cmを幅69×奥行16×高さ16に換算配置。総重量（約）4.4kg"
+  },
+  {
+    "name": "チェアワン (1822221)",
+    "maker": "ヘリノックス",
+    "category": "チェア",
+    "storage_size_cm": {
+      "width": 35.5,
+      "depth": 11,
+      "height": 11
+    },
+    "weight_kg": 0.965,
+    "price_yen": 15800,
+    "is_estimate": false,
+    "source_url": "https://webshop.montbell.jp/goods/disp.php?product_id=1822221",
+    "checked_date": "2026-12-21",
+    "notes": "国内正規代理店モンベル公式ストア。収納サイズ幅35.5×奥行き11×高さ11cm、重量893g（スタッフバッグ込み965gのため0.965kgを採用）"
+  },
+  {
+    "name": "インフィニティチェア",
+    "maker": "コールマン",
+    "category": "チェア",
+    "storage_size_cm": {
+      "width": 14,
+      "depth": 69,
+      "height": 90
+    },
+    "weight_kg": 8.8,
+    "price_yen": 12980,
+    "is_estimate": false,
+    "source_url": "https://ec.coleman.co.jp/item/2000033139.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 収納時サイズ約14×69×90(h)cm、重量約8.8kg"
+  },
+  {
+    "name": "スゴイッス (C1-774)",
+    "maker": "DOD",
+    "category": "チェア",
+    "storage_size_cm": {
+      "width": 39,
+      "depth": 46,
+      "height": 11
+    },
+    "weight_kg": 2.3,
+    "price_yen": 12100,
+    "is_estimate": false,
+    "source_url": "https://www.dod.camp/product/c1_774_tn/",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 （約）W39×D46×H11cm、総重量（約）2.3kg。参考価格（税込）"
+  },
+  {
+    "name": "CSブラックラベル アルミ背付ベンチ (UC-1660)",
+    "maker": "キャプテンスタッグ",
+    "category": "チェア",
+    "storage_size_cm": {
+      "width": 104,
+      "depth": 64,
+      "height": 8.5
+    },
+    "weight_kg": 3.8,
+    "price_yen": 10120,
+    "is_estimate": false,
+    "source_url": "https://www.captainstag.net/page_images/catalog2022/02_CS_Black_Label.pdf",
+    "checked_date": "2026-12-21",
+    "notes": "メーカー公式カタログ2022掲載: 収納サイズ（約）1,040×640×厚さ85mm、重量（約）3.8kg、価格9,200円（税込10,120円）"
+  },
+  {
+    "name": "レイチェア NX",
+    "maker": "コールマン",
+    "category": "チェア",
+    "storage_size_cm": {
+      "width": 25,
+      "depth": 15,
+      "height": 86
+    },
+    "weight_kg": 3.9,
+    "price_yen": 12870,
+    "is_estimate": false,
+    "source_url": "https://ec.coleman.co.jp/item/2219642.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 収納時サイズ約25×15×86(h)cm、重量約3.9kg"
+  },
+  {
+    "name": "バタフライテーブルNX/120",
+    "maker": "コールマン",
+    "category": "テーブル",
+    "storage_size_cm": {
+      "width": 60,
+      "depth": 60,
+      "height": 5.7
+    },
+    "weight_kg": 5,
+    "price_yen": 19910,
+    "is_estimate": false,
+    "source_url": "https://ec.coleman.co.jp/item/2238333.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 収納サイズ約60×60×5.7cm、重量約5kg"
+  },
+  {
+    "name": "ワンアクションローテーブル竹 (LV-100TR)",
+    "maker": "スノーピーク",
+    "category": "テーブル",
+    "storage_size_cm": {
+      "width": 84.6,
+      "depth": 24.8,
+      "height": 5
+    },
+    "weight_kg": 5.5,
+    "price_yen": 27500,
+    "is_estimate": false,
+    "source_url": "https://www.naturum.co.jp/product/?itemcd=3019144&utm_campaign=facebook_feed",
+    "checked_date": "2026-12-21",
+    "notes": "二次出典（販売店、メーカー希望小売価格27,500円表示）。収納サイズ248×846×50mmを幅84.6×奥行24.8×高さ5cmに換算配置、重量5.5kg"
+  },
+  {
+    "name": "アルミロールテーブルコンパクト (UC-520)",
+    "maker": "キャプテンスタッグ",
+    "category": "テーブル",
+    "storage_size_cm": {
+      "width": 7,
+      "depth": 6,
+      "height": 40
+    },
+    "weight_kg": 0.7,
+    "price_yen": 4398,
+    "is_estimate": true,
+    "source_url": "https://www.monotaro.com/p/3096/6504/?utm_id=fb_rm",
+    "checked_date": "2026-12-21",
+    "notes": "二次出典（販売店）。収納サイズ（約）70×60×長さ400mm、重量（約）700g、価格は販売店表示"
+  },
+  {
+    "name": "ナチュラルウッドロールテーブル クラシック（110）",
+    "maker": "コールマン",
+    "category": "テーブル",
+    "storage_size_cm": {
+      "width": 19,
+      "depth": 20,
+      "height": 70
+    },
+    "weight_kg": 5.3,
+    "price_yen": 21780,
+    "is_estimate": false,
+    "source_url": "https://ec.coleman.co.jp/item/2000026802.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式表記 収納時サイズ約19×20×70(h)cm、重量約5.3kg"
+  },
+  {
+    "name": "シームレス ダウンハガー800 #3",
+    "maker": "モンベル",
+    "category": "寝袋",
+    "storage_size_cm": {
+      "width": 13,
+      "depth": null,
+      "height": 26
+    },
+    "weight_kg": 0.568,
+    "price_yen": 29500,
+    "is_estimate": false,
+    "source_url": "https://webshop.montbell.jp/goods/disp.php?product_id=1121487&top_sk=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%8F%E3%82%AC%E3%83%BC",
+    "checked_date": "2026-12-21",
+    "notes": "公式。収納サイズΦ13×26cm（3.0L）、重量568g（スタッフバッグ含む589g）。快適温度5℃。"
+  },
+  {
+    "name": "パフォーマーIII/C10",
+    "maker": "コールマン",
+    "category": "寝袋",
+    "storage_size_cm": {
+      "width": 20,
+      "depth": null,
+      "height": 40
+    },
+    "weight_kg": 1.1,
+    "price_yen": 4950,
+    "is_estimate": false,
+    "source_url": "https://www.yodobashi.com/product/100000001004220667/",
+    "checked_date": "2026-12-21",
+    "notes": "二次（販売店）。収納時約φ20×40cm、約1.1kg、快適温度10℃以上、封筒型。価格は販売店表示。"
+  },
+  {
+    "name": "ネオエアー Xライト NXT レギュラー",
+    "maker": "サーマレスト",
+    "category": "マット",
+    "storage_size_cm": {
+      "width": 23,
+      "depth": 10,
+      "height": null
+    },
+    "weight_kg": 0.37,
+    "price_yen": null,
+    "is_estimate": false,
+    "source_url": "https://cascadedesigns.com/products/neoair-xlite-nxt-sleeping-pad",
+    "checked_date": "2026-12-21",
+    "notes": "公式（海外）。Packed Dimensions 23×10cm、370g、R値4.5。円価格は公式で未確認のためnull。"
+  },
+  {
+    "name": "ソトネノサソイ L",
+    "maker": "DOD",
+    "category": "マット",
+    "storage_size_cm": {
+      "width": 75,
+      "depth": 22,
+      "height": 22
+    },
+    "weight_kg": 5.2,
+    "price_yen": 14150,
+    "is_estimate": false,
+    "source_url": "https://www.dod.camp/product/cm3_220/?utm_source=journal&utm_medium=url_link&utm_campaign=recommend",
+    "checked_date": "2026-12-21",
+    "notes": "公式比較表。収納（約）W75×D22×H22cm、（約）5.2kg、参考価格14,150円。厚さ4.5cm。"
+  },
+  {
+    "name": "キャンパーインフレーターマットハイピーク/シングル",
+    "maker": "コールマン",
+    "category": "マット",
+    "storage_size_cm": {
+      "width": 21,
+      "depth": null,
+      "height": 72
+    },
+    "weight_kg": 2.7,
+    "price_yen": 17490,
+    "is_estimate": false,
+    "source_url": "https://ec.coleman.co.jp/item/2000036153.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式。収納時約φ21×72cm、約2.7kg。公式表示はSALE13,200円／通常17,490円のため通常価格を採用。厚さ10cm。"
+  },
+  {
+    "name": "エクストリームクーラー/28QT",
+    "maker": "コールマン",
+    "category": "クーラーボックス",
+    "storage_size_cm": {
+      "width": 46,
+      "depth": 31,
+      "height": 42
+    },
+    "weight_kg": 3.2,
+    "price_yen": 7590,
+    "is_estimate": false,
+    "source_url": "https://ec.coleman.co.jp/item/2000037321.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式。本体サイズ約46×31×42(H)cm、約3.2kg、容量約26L。"
+  },
+  {
+    "name": "アイスボックス PRO 30L NX-030V",
+    "maker": "シマノ",
+    "category": "クーラーボックス",
+    "storage_size_cm": {
+      "width": 58.3,
+      "depth": 35,
+      "height": 35
+    },
+    "weight_kg": 7.7,
+    "price_yen": 60000,
+    "is_estimate": false,
+    "source_url": "https://lifestyle.shimano.com/icebox/",
+    "checked_date": "2026-12-21",
+    "notes": "公式で重量7.7kg・価格60,000円・容量30Lを確認。外寸58.3×35×35cmは販売店表記（公式ページは寸法図画像のみ）。"
+  },
+  {
+    "name": "ハイパー氷点下クーラーXL",
+    "maker": "ロゴス",
+    "category": "クーラーボックス",
+    "storage_size_cm": {
+      "width": 44,
+      "depth": 35,
+      "height": 12.5
+    },
+    "weight_kg": 1.95,
+    "price_yen": 15400,
+    "is_estimate": false,
+    "source_url": "https://www.logos.ne.jp/products/info/952",
+    "checked_date": "2026-12-21",
+    "notes": "公式。収納サイズ（約）縦35×横44×高さ12.5cmを幅44・奥行35・高さ12.5に割当。総重量約1.95kg、容量約40L。"
+  },
+  {
+    "name": "RBほおずき ES-170",
+    "maker": "スノーピーク",
+    "category": "ランタン",
+    "storage_size_cm": {
+      "width": 10.7,
+      "depth": null,
+      "height": 8.7
+    },
+    "weight_kg": 0.28,
+    "price_yen": 15290,
+    "is_estimate": false,
+    "source_url": "https://ec.snowpeak.co.jp/assets/images/manual/ES-170-IV_manual.pdf",
+    "checked_date": "2026-12-21",
+    "notes": "公式取扱説明書でφ107×87(h)mm・280gを確認。価格15,290円は公式ストア価格を引用する二次情報で確認。"
+  },
+  {
+    "name": "クアッドマルチパネルランタンplus",
+    "maker": "コールマン",
+    "category": "ランタン",
+    "storage_size_cm": {
+      "width": 14.5,
+      "depth": null,
+      "height": 23.5
+    },
+    "weight_kg": 1.2,
+    "price_yen": 12870,
+    "is_estimate": false,
+    "source_url": "https://ec.coleman.co.jp/sc/pickup_210129_01.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式。約Φ14.5×23.5(h)cm、約1.2kg、12,870円。"
+  },
+  {
+    "name": "ライトハウスマイクロフラッシュ",
+    "maker": "ゴールゼロ",
+    "category": "ランタン",
+    "storage_size_cm": {
+      "width": 3.775,
+      "depth": null,
+      "height": 9.3
+    },
+    "weight_kg": 0.068,
+    "price_yen": null,
+    "is_estimate": false,
+    "source_url": "https://goalzero.com/collections/lights/products/40-pack-lighthouse-micro-flash-usb-rechargeable-lanterns",
+    "checked_date": "2026-12-21",
+    "notes": "公式（40個パックページの1台分仕様）。93×37.75mm、68g。単品の円価格は未確認のためnull。"
+  },
+  {
+    "name": "レギュレーターストーブ ST-310",
+    "maker": "SOTO",
+    "category": "バーナー/コンロ",
+    "storage_size_cm": {
+      "width": 14,
+      "depth": 7,
+      "height": 11
+    },
+    "weight_kg": 0.33,
+    "price_yen": 7480,
+    "is_estimate": false,
+    "source_url": "https://soto.shinfuji.co.jp/wp-content/uploads/products/ST-310torisetsu.pdf",
+    "checked_date": "2026-12-21",
+    "notes": "公式取扱説明書で収納時幅140×奥行70×高さ110mm・330g。価格7,480円は公式価格改定表（2025年）で確認。"
+  },
+  {
+    "name": "カセットフー タフまる CB-ODX-1",
+    "maker": "イワタニ",
+    "category": "バーナー/コンロ",
+    "storage_size_cm": {
+      "width": 37.6,
+      "depth": 34.1,
+      "height": 13.6
+    },
+    "weight_kg": 3.6,
+    "price_yen": 11000,
+    "is_estimate": false,
+    "source_url": "https://www.himaraya.co.jp/index.php/product/0000001016654",
+    "checked_date": "2026-12-21",
+    "notes": "二次（販売店）。ケースサイズ幅376×奥行341×高さ136mm相当、重量はケース込約3.6kg（本体約2.4kg）。価格はメーカー希望小売価格11,000円。"
+  },
+  {
+    "name": "ファイアグリル 683040",
+    "maker": "ユニフレーム",
+    "category": "焚き火台",
+    "storage_size_cm": {
+      "width": 37.5,
+      "depth": 37.5,
+      "height": 7
+    },
+    "weight_kg": 2.7,
+    "price_yen": 7920,
+    "is_estimate": false,
+    "source_url": "https://www.uniflame.co.jp/catalogs/2026/data/171/contents.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式カタログ。収納時約37.5×37.5×7(高さ)cm、約2.7kg、7,920円。"
+  },
+  {
+    "name": "焚火台 M ST-033R",
+    "maker": "スノーピーク",
+    "category": "焚き火台",
+    "storage_size_cm": {
+      "width": 45,
+      "depth": 51.5,
+      "height": 3.2
+    },
+    "weight_kg": 3.5,
+    "price_yen": 14300,
+    "is_estimate": false,
+    "source_url": "https://www.snowpeak.co.jp/products/ST-030R/",
+    "checked_date": "2026-12-21",
+    "notes": "公式。収納サイズ450×515×32mm、3.5kg、14,300円（税込）。"
+  },
+  {
+    "name": "ファイアーディスク",
+    "maker": "コールマン",
+    "category": "焚き火台",
+    "storage_size_cm": {
+      "width": 46,
+      "depth": null,
+      "height": 8.5
+    },
+    "weight_kg": 1.6,
+    "price_yen": 8690,
+    "is_estimate": false,
+    "source_url": "https://ec.coleman.co.jp/item/2000031235.html",
+    "checked_date": "2026-12-21",
+    "notes": "公式。収納時約φ46×8.5(h)cm、約1.6kg。"
+  },
+  {
+    "name": "再生ポリプロピレン入り 頑丈収納ボックス 大 約50L",
+    "maker": "無印良品",
+    "category": "コンテナ/収納ボックス",
+    "storage_size_cm": {
+      "width": 60,
+      "depth": 39,
+      "height": 37
+    },
+    "weight_kg": 2.6,
+    "price_yen": 2990,
+    "is_estimate": false,
+    "source_url": "https://item.rakuten.co.jp/mujirushi-ryohin/4550583880477/",
+    "checked_date": "2026-12-21",
+    "notes": "無印良品公式店。外寸約幅60×奥行39×高さ37cm、重量約2.6kg。価格2,990円は無印良品公式の価格改定案内・商品表示で確認。"
+  },
+  {
+    "name": "シェルフコンテナ 25 UG-025G",
+    "maker": "スノーピーク",
+    "category": "コンテナ/収納ボックス",
+    "storage_size_cm": {
+      "width": 52,
+      "depth": 32.5,
+      "height": 21
+    },
+    "weight_kg": 3.6,
+    "price_yen": 14520,
+    "is_estimate": false,
+    "source_url": "https://mitsui-shopping-park.com/ec/p/1540300024176?utm_medium=display&utm_source=meta&utm_campaign=display-dynamic&utm_term=ca202411&utm_content=21000001",
+    "checked_date": "2026-12-21",
+    "notes": "二次（販売店）。サイズ520×325×210(h)mm、3.6kg。公式取扱説明書でも同寸法・重量を確認。価格は販売店表示。"
+  },
+  {
+    "name": "トランクカーゴ TC-50S 50L",
+    "maker": "リス",
+    "category": "コンテナ/収納ボックス",
+    "storage_size_cm": {
+      "width": 60,
+      "depth": 39,
+      "height": 35.7
+    },
+    "weight_kg": 2.646,
+    "price_yen": 4950,
+    "is_estimate": false,
+    "source_url": "https://www.yodobashi.com/product/100000001006257628/",
+    "checked_date": "2026-12-21",
+    "notes": "二次（販売店）。外寸W600×D390×H357mm、約2.6kg（他販売店表記2.646kg）。価格は希望小売価格4,950円。"
+  },
+  {
+    "name": "チェアワン LT",
+    "maker": "ヘリノックス",
+    "category": "その他",
+    "storage_size_cm": {
+      "width": 13,
+      "depth": 35.5,
+      "height": 11.5
+    },
+    "weight_kg": 0.83,
+    "price_yen": 21500,
+    "is_estimate": false,
+    "source_url": "https://helinox.tokyo/products/chair-one-lt-black?variant=51751189315885&utm_medium=feed&utm_campaign=meta_catalog&utm_content=product_card",
+    "checked_date": "2026-12-21",
+    "notes": "公式。収納サイズW13×D35.5×H11.5cm、収納時重量830g（使用時770g）。チェア。"
+  }
+]
